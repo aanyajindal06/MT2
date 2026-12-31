@@ -1,0 +1,75 @@
+header {
+    padding: 15px;
+    color: white;
+    background-color: #14025d;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 10px;
+    background-color: #14025d;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+}
+
+.box {
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f8fb;
+    border: 2px solid #5b8cc0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px gray;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 3px solid #0b3d75;
+}
+
+.box {
+    color: #14025d;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #14025d;
+}
+
+.skill {
+    padding: 10px 16px;
+    color: white;
+    border-radius: 8px;
+}
+
+.red {
+    background-color: orange;
+}
+
+.blue {
+    background-color: rgba(16, 187, 244, 0.57);
+}
+
+.brown {
+    background-color: rgba(124, 124, 4, 0.871);
+}
+
+.navy {
+    background-color: darkblue;
+}
